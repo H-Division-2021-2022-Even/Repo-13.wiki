@@ -1,4 +1,5 @@
-step 1:start
+
+step 1:Start
 step 2:recieve the commands from user 
 step 3:execute the commands 
 step 4:when power on sense the object
