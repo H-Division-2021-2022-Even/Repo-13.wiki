@@ -1,4 +1,4 @@
-### MOTOR SIZING
+### MOTOR SIZING ### OF JHONSON DC GEAR MOTOR
 
 Mass[m]=1.5kg
 
