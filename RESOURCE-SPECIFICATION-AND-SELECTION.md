@@ -14,8 +14,8 @@ Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor
 
 ## POWER ADAPTOR CALCULATION 
 I=Stall current*number of motors* F.O.S
-I= A * 4 * 1.2 = 4.32mA
-as per our calculation we are going to use power adapter of 12v-4A
+I=2600 * 1.2 = 3120 mA = 3.12A
+as per our calculation we are going to use power adapter of 12v-3.12A
 |
 |Name | Specification |current specific|  Quantity|  weight(gm)|
 |-----|------|-----|------|-----|
@@ -29,9 +29,9 @@ as per our calculation we are going to use power adapter of 12v-4A
 |--|-----|-----|-----|-----|-----|
 |5)|Bluetooth module  |this module is used to receive data and send it to Arduino through Tx pin of Bluetooth module |1 |50gm|
 |--|--------|---------|-----|-----|------|
-|6) |servo motor  |Tower pro SG90| 2 |72gm|
+|6) |servo motor  |Tower pro SG90| 650mA|2 |72gm|
 |--|------|------|-----|-----|-----|
-|7)|Stepper motor| NEMMA stepper motor with extremely  High efficiency and full load speed |1| 400gm|
+|7)|Stepper motor| NEMMA stepper motor with extremely High efficiency and full load speed |400mA|1| 400gm|
 |--|-------|------|------|-------|-------|
 
 
