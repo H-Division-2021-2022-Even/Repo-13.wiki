@@ -14,7 +14,7 @@ Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor
 
 ## POWER ADAPTOR CALCULATION 
 I=Stall current*number of motors* F.O.S
-I= 900mA * 4 * 1.2 = 4.32mA
+I= A * 4 * 1.2 = 4.32mA
 as per our calculation we are going to use power adapter of 12v-4A
 |
 |Name | Specification |current specific|  Quantity|  weight(gm)|
