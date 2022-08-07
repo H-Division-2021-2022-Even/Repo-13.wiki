@@ -19,7 +19,7 @@ Radius=3.6cm
 
 F=m*g=0.03 * 980.6=29.418kgcm
 
-Torque=F*r=29.418*3.6=105.904kgcm
+Torque=F*r=29.418 * 3.6=105.904kgcm
 
 Total torque=T*F.O.S=105.904*1.5=158.8572kgcm
 
