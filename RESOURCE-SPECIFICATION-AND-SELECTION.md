@@ -17,7 +17,7 @@ Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor
 
 Radius=3.6cm
 
-F=m*g=0.03*980.6=29.418kgcm
+F=m*g=0.03 * 980.6=29.418kgcm
 
 Torque=F*r=29.418*3.6=105.904kgcm
 
