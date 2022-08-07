@@ -12,6 +12,14 @@ Total torque = torque * factor of safety = 10.5*1.5 = 15.75 kgcm
 
 Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor 
 
+### MOTOR SIZING OF SERVO MOTOR
+# Total mass=0.26kg
+Radius=2cm
+F=Total mass*9.8
+F=2.60N
+T=F*F.O.S*r
+T=0.8kg/cm
+
 ## POWER ADAPTOR CALCULATION 
 I=Stall current*number of motors* F.O.S
 I=2600 * 1.2 = 3120 mA = 3.12A
@@ -24,7 +32,7 @@ as per our calculation we are going to use power adapter of 12v-3.12A
 |DC motor | Johnson DC motor with high torque|  900mA | 1 | 150gm|
 |Bluetooth module  |this module is used to receive data and send it to Arduino through Tx pin of Bluetooth module |12mA|1 |50gm|
 |servo motor  |Tower pro SG90| 650mA|2 |72gm|
-|Stepper motor| NEMMA stepper motor with extremely High efficiency and full load speed |400mA|1| 400gm|
+|Stepper motor| NEMMA 17 stepper motor with extremely High efficiency and full load speed |400mA|1| 400gm|
 
 
 
