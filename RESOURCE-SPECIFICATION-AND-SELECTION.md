@@ -27,7 +27,7 @@ Torque on motor T=1.58kgcm
 
 As per calculation we use Servo motor Tower pro SG-90
 
-### MOTOR SIZING OF NEMMA17 STEPPER MOTOR
+
 
 ## POWER ADAPTOR CALCULATION 
 I=Stall current*number of motors* F.O.S
