@@ -13,17 +13,21 @@ Total torque = torque * factor of safety = 10.5*1.5 = 15.75 kgcm
 Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor 
 
 ### MOTOR SIZING OF SERVO MOTOR
- Total mass=0.26kg
+ Mass=0.03kg
 
-Radius=2cm
+Radius=3.6cm
 
-F=Total mass*9.8
+F=m*g=0.03*980.6=29.418kgcm
 
-F=2.60N
+Torque=F*r=29.418*3.6=105.904kgcm
 
-T=F*F.O.S*r
+Total torque=T*F.O.S=105.904*1.5=158.8572kgcm
 
-T=0.8kg/cm
+Torque on motor T=1.58kgcm
+
+As per calculation we use Servo motor Tower pro SG-90
+
+### MOTOR SIZING OF NEMMA17 STEPPER MOTOR
 
 ## POWER ADAPTOR CALCULATION 
 I=Stall current*number of motors* F.O.S
