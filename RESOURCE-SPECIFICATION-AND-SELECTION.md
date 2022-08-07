@@ -13,11 +13,16 @@ Total torque = torque * factor of safety = 10.5*1.5 = 15.75 kgcm
 Motor selected = 60 RPM high torque side shaft Jhonson DC gear motor 
 
 ### MOTOR SIZING OF SERVO MOTOR
-# Total mass=0.26kg
+ Total mass=0.26kg
+
 Radius=2cm
+
 F=Total mass*9.8
+
 F=2.60N
+
 T=F*F.O.S*r
+
 T=0.8kg/cm
 
 ## POWER ADAPTOR CALCULATION 
